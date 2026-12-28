@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+	<body>
+		<h2>Counting to 1000</h2>
+		<p id="demoLoops"></p>
+		<script>
+			let text = " ";
+			for(let i = 1; i <= 1000; i++){
+				if (i === 699){
+					continue;
+				}
+				text += i + " ";
+			}
+			document.getElementById("demoLoops").innerHTML = text;
+		</script>S
+	</body>
+</html>
